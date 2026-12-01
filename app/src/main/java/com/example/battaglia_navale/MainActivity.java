@@ -27,6 +27,8 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+        GestorePartita.partita = new Partita();
+
         btnNewGame=findViewById(R.id.btn_new_game);
 
         btnNewGame.setOnClickListener(new View.OnClickListener() {
